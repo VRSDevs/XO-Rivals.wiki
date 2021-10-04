@@ -1,0 +1,1 @@
+[Página principal](https://github.com/VRSDevs/XO-Rivals/wiki) | [GDD](https://github.com/VRSDevs/XO-Rivals/wiki/Documento-de-dise%C3%B1o-de-juego-(GDD))
